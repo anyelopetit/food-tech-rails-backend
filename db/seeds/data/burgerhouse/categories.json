@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Hamburguesas",
+    "description": "Our specialty burgers",
+    "order": 1,
+    "station": "GRILL"
+  },
+  {
+    "name": "Acompañamientos",
+    "description": "Delicious sides",
+    "order": 2,
+    "station": "FRYER"
+  },
+  {
+    "name": "Bebidas",
+    "description": "Cool drinks",
+    "order": 3,
+    "station": "DRINKS"
+  }
+]

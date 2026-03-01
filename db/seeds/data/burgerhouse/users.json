@@ -1,0 +1,9 @@
+[
+  {
+    "email": "admin@burgerhouse.com",
+    "password": "admin123",
+    "firstName": "Admin",
+    "lastName": "Burger",
+    "role": "ADMIN"
+  }
+]

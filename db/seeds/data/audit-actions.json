@@ -1,0 +1,334 @@
+{
+  "auditActions": [
+    {
+      "module": "ORDERS",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Crear nuevo pedido",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar información del pedido",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF", "DELIVERY"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar pedido",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "CANCEL",
+          "description": "Cancelar pedido",
+          "allowedRoles": ["ADMIN", "SELLER", "WAITER"]
+        },
+        {
+          "action": "COMPLETE",
+          "description": "Completar pedido",
+          "allowedRoles": ["ADMIN", "CHEF", "DELIVERY"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver detalles del pedido",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF", "DELIVERY", "CASHIER"]
+        }
+      ]
+    },
+    {
+      "module": "PRODUCTS",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Crear nuevo producto",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar información del producto",
+          "allowedRoles": ["ADMIN", "SELLER"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar producto",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver detalles del producto",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF"]
+        }
+      ]
+    },
+    {
+      "module": "CATEGORIES",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Crear nueva categoría",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar categoría",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar categoría",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver categorías",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF"]
+        }
+      ]
+    },
+    {
+      "module": "DISCOUNTS",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Crear nuevo descuento",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar descuento",
+          "allowedRoles": ["ADMIN", "SELLER"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar descuento",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver descuentos",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CASHIER"]
+        }
+      ]
+    },
+    {
+      "module": "CUSTOMERS",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Registrar nuevo cliente",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar información del cliente",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar cliente",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver información del cliente",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CASHIER", "DELIVERY"]
+        }
+      ]
+    },
+    {
+      "module": "PAYMENTS",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Registrar nuevo pago",
+          "allowedRoles": ["ADMIN", "SELLER", "CASHIER", "WAITER"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar información del pago",
+          "allowedRoles": ["ADMIN", "CASHIER"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar pago",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver información del pago",
+          "allowedRoles": ["ADMIN", "SELLER", "CASHIER", "WAITER"]
+        }
+      ]
+    },
+    {
+      "module": "DELIVERY",
+      "actions": [
+        {
+          "action": "UPDATE",
+          "description": "Actualizar estado de entrega",
+          "allowedRoles": ["ADMIN", "DELIVERY"]
+        },
+        {
+          "action": "COMPLETE",
+          "description": "Completar entrega",
+          "allowedRoles": ["ADMIN", "DELIVERY"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver información de entregas",
+          "allowedRoles": ["ADMIN", "DELIVERY", "SELLER", "WAITER"]
+        }
+      ]
+    },
+    {
+      "module": "KITCHEN",
+      "actions": [
+        {
+          "action": "UPDATE",
+          "description": "Actualizar estado de preparación",
+          "allowedRoles": ["ADMIN", "CHEF"]
+        },
+        {
+          "action": "COMPLETE",
+          "description": "Completar preparación de platillo",
+          "allowedRoles": ["ADMIN", "CHEF"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver órdenes de cocina",
+          "allowedRoles": ["ADMIN", "CHEF", "WAITER"]
+        }
+      ]
+    },
+    {
+      "module": "INVENTORY",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Agregar producto al inventario",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar stock del inventario",
+          "allowedRoles": ["ADMIN", "CHEF", "SELLER"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar producto del inventario",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver inventario",
+          "allowedRoles": ["ADMIN", "CHEF", "SELLER", "WAITER"]
+        }
+      ]
+    },
+    {
+      "module": "USERS",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Crear nuevo usuario",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar información del usuario",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Eliminar usuario",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver información de usuarios",
+          "allowedRoles": ["ADMIN"]
+        }
+      ]
+    },
+    {
+      "module": "REPORTS",
+      "actions": [
+        {
+          "action": "VIEW",
+          "description": "Ver reportes",
+          "allowedRoles": ["ADMIN", "SELLER", "CASHIER"]
+        },
+        {
+          "action": "EXPORT",
+          "description": "Exportar reportes",
+          "allowedRoles": ["ADMIN", "SELLER"]
+        },
+        {
+          "action": "DOWNLOAD",
+          "description": "Descargar reportes",
+          "allowedRoles": ["ADMIN", "SELLER"]
+        }
+      ]
+    },
+    {
+      "module": "BILLING",
+      "actions": [
+        {
+          "action": "CREATE",
+          "description": "Crear factura",
+          "allowedRoles": ["ADMIN", "SELLER"]
+        },
+        {
+          "action": "UPDATE",
+          "description": "Actualizar factura",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "DELETE",
+          "description": "Anular factura",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver facturas",
+          "allowedRoles": ["ADMIN", "SELLER", "CASHIER"]
+        },
+        {
+          "action": "DOWNLOAD",
+          "description": "Descargar factura",
+          "allowedRoles": ["ADMIN", "SELLER", "CASHIER"]
+        }
+      ]
+    },
+    {
+      "module": "SETTINGS",
+      "actions": [
+        {
+          "action": "UPDATE",
+          "description": "Actualizar configuración del sistema",
+          "allowedRoles": ["ADMIN"]
+        },
+        {
+          "action": "VIEW",
+          "description": "Ver configuración",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF", "DELIVERY", "CASHIER"]
+        }
+      ]
+    },
+    {
+      "module": "AUTHENTICATION",
+      "actions": [
+        {
+          "action": "LOGIN",
+          "description": "Iniciar sesión en el sistema",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF", "DELIVERY", "CASHIER"]
+        },
+        {
+          "action": "LOGOUT",
+          "description": "Cerrar sesión",
+          "allowedRoles": ["ADMIN", "WAITER", "SELLER", "CHEF", "DELIVERY", "CASHIER"]
+        }
+      ]
+    }
+  ]
+}

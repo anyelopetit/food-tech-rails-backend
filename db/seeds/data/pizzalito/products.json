@@ -1,0 +1,185 @@
+[
+  {
+    "name": "Pizza Margherita",
+    "description": "Pizza clásica con salsa de tomate, mozzarella y albahaca",
+    "price": 12.99,
+    "cost": 8.5,
+    "image": "/api/placeholder/300/200",
+    "tags": ["pizza", "vegetariano", "popular"],
+    "stock": 25,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "OVEN",
+    "variations": [
+      { "name": "Pequeña", "priceModifier": -3, "isDefault": false },
+      { "name": "Mediana", "priceModifier": 0, "isDefault": true },
+      { "name": "Grande", "priceModifier": 4, "isDefault": false }
+    ],
+    "rawMaterials": [
+      { "rawMaterialIndex": 0, "quantity": 0.2 },
+      { "rawMaterialIndex": 1, "quantity": 0.05 },
+      { "rawMaterialIndex": 2, "quantity": 0.1 },
+      { "rawMaterialIndex": 3, "quantity": 0.01 }
+    ]
+  },
+  {
+    "name": "Pizza Pepperoni",
+    "description": "Pizza con pepperoni y queso mozzarella",
+    "price": 14.99,
+    "cost": 9.5,
+    "tags": ["pizza", "pepperoni", "popular"],
+    "stock": 20,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "OVEN",
+    "variations": [
+      { "name": "Pequeña", "priceModifier": -3, "isDefault": false },
+      { "name": "Mediana", "priceModifier": 0, "isDefault": true },
+      { "name": "Grande", "priceModifier": 4, "isDefault": false }
+    ],
+    "rawMaterials": [
+      { "rawMaterialIndex": 0, "quantity": 0.2 },
+      { "rawMaterialIndex": 1, "quantity": 0.05 },
+      { "rawMaterialIndex": 2, "quantity": 0.12 }
+    ]
+  },
+  {
+    "name": "Hamburguesa Clásica",
+    "description": "Hamburguesa con carne de res, lechuga, tomate y cebolla",
+    "price": 8.99,
+    "cost": 5.5,
+    "tags": ["hamburguesa", "carne"],
+    "stock": 15,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 1,
+    "station": "GRILL",
+    "rawMaterials": [
+      { "rawMaterialIndex": 4, "quantity": 0.15 },
+      { "rawMaterialIndex": 5, "quantity": 1 },
+      { "rawMaterialIndex": 6, "quantity": 0.05 },
+      { "rawMaterialIndex": 7, "quantity": 0.03 },
+      { "rawMaterialIndex": 8, "quantity": 0.02 }
+    ]
+  },
+  {
+    "name": "Hamburguesa con Queso",
+    "description": "Hamburguesa clásica con queso cheddar derretido",
+    "price": 10.99,
+    "cost": 6.5,
+    "tags": ["hamburguesa", "queso", "cheddar"],
+    "stock": 18,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 1,
+    "station": "GRILL",
+    "rawMaterials": [
+      { "rawMaterialIndex": 4, "quantity": 0.15 },
+      { "rawMaterialIndex": 5, "quantity": 1 },
+      { "rawMaterialIndex": 6, "quantity": 0.05 },
+      { "rawMaterialIndex": 7, "quantity": 0.03 },
+      { "rawMaterialIndex": 8, "quantity": 0.02 },
+      { "rawMaterialIndex": 9, "quantity": 0.05 }
+    ]
+  },
+  {
+    "name": "Milanesa c/ Papas",
+    "description": "Milanesa de pollo empanada con papas fritas",
+    "price": 11.99,
+    "cost": 6.5,
+    "tags": ["pollo", "milanesa", "empanado"],
+    "stock": 12,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 2,
+    "station": "FRYER",
+    "rawMaterials": [
+      { "rawMaterialIndex": 12, "quantity": 0.18 },
+      { "rawMaterialIndex": 13, "quantity": 0.05 },
+      { "rawMaterialIndex": 14, "quantity": 1 },
+      { "rawMaterialIndex": 10, "quantity": 0.2 },
+      { "rawMaterialIndex": 11, "quantity": 0.1 }
+    ]
+  },
+  {
+    "name": "Papas Fritas",
+    "description": "Papas fritas caseras crujientes",
+    "price": 3.99,
+    "cost": 1.5,
+    "tags": ["papas", "acompañamiento", "vegano"],
+    "stock": 100,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 3,
+    "station": "FRYER",
+    "variations": [
+      { "name": "Pequeña", "priceModifier": -1.5, "isDefault": false },
+      { "name": "Mediana", "priceModifier": 0, "isDefault": true },
+      { "name": "Grande", "priceModifier": 2, "isDefault": false }
+    ],
+    "rawMaterials": [
+      { "rawMaterialIndex": 10, "quantity": 0.15 },
+      { "rawMaterialIndex": 11, "quantity": 0.05 }
+    ]
+  },
+  {
+    "name": "Ensalada César",
+    "description": "Ensalada fresca con lechuga, tomate y aderezo césar",
+    "price": 6.99,
+    "cost": 3.5,
+    "tags": ["ensalada", "saludable", "vegetariano"],
+    "stock": 20,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 4,
+    "station": "COLD",
+    "rawMaterials": [
+      { "rawMaterialIndex": 6, "quantity": 0.15 },
+      { "rawMaterialIndex": 7, "quantity": 0.08 }
+    ]
+  },
+  {
+    "name": "Coca Cola",
+    "description": "Bebida gaseosa refrescante",
+    "price": 1.0,
+    "cost": 0.5,
+    "tags": ["bebida", "gaseosa"],
+    "stock": 20,
+    "minStock": 5,
+    "maxStock": 50,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 5,
+    "station": "DRINKS",
+    "variations": [
+      { "name": "500ml", "priceModifier": 0, "costModifier": 0, "isDefault": true },
+      { "name": "1.5L", "priceModifier": 2.0, "costModifier": 0.8, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Agua Mineral",
+    "description": "Agua mineral natural",
+    "price": 1.99,
+    "cost": 0.8,
+    "tags": ["bebida", "agua", "saludable"],
+    "stock": 80,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 5,
+    "station": "DRINKS"
+  },
+  {
+    "name": "Cerveza",
+    "description": "Cerveza fría artesanal",
+    "price": 4.5,
+    "cost": 2.5,
+    "tags": ["bebida", "cerveza", "alcohol"],
+    "stock": 60,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 5,
+    "station": "DRINKS"
+  }
+]

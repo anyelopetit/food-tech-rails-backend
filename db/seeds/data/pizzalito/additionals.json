@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Extra Cheese",
+    "price": 2.0,
+    "productIndexes": [0]
+  },
+  {
+    "name": "Extra Pepperoni",
+    "price": 3.0,
+    "productIndexes": [0]
+  },
+  {
+    "name": "Bacon",
+    "price": 2.5,
+    "productIndexes": [0]
+  }
+]

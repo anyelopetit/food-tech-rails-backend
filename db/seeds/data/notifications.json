@@ -1,0 +1,209 @@
+[
+  {
+    "type": "ORDER_CREATED",
+    "title": "Nuevo pedido recibido",
+    "message": "Se ha recibido un nuevo pedido #1234 por un valor de $45.50",
+    "priority": "HIGH",
+    "isRead": false,
+    "relatedType": "order",
+    "relatedId": "order-1",
+    "metadata": {
+      "orderNumber": "1234",
+      "amount": 45.50,
+      "items": 3
+    }
+  },
+  {
+    "type": "ORDER_READY",
+    "title": "Pedido listo para entregar",
+    "message": "El pedido #1230 está listo para ser recogido",
+    "priority": "MEDIUM",
+    "isRead": false,
+    "relatedType": "order",
+    "relatedId": "order-2",
+    "metadata": {
+      "orderNumber": "1230"
+    }
+  },
+  {
+    "type": "ORDER_DELIVERED",
+    "title": "Pedido entregado",
+    "message": "El pedido #1228 fue entregado exitosamente al cliente",
+    "priority": "LOW",
+    "isRead": true,
+    "relatedType": "order",
+    "relatedId": "order-3",
+    "metadata": {
+      "orderNumber": "1228",
+      "deliveryTime": "18:45"
+    }
+  },
+  {
+    "type": "INVENTORY_LOW_STOCK",
+    "title": "Alerta de stock bajo",
+    "message": "El producto 'Hamburguesa Clásica' tiene solo 5 unidades disponibles",
+    "priority": "HIGH",
+    "isRead": false,
+    "relatedType": "product",
+    "relatedId": "product-1",
+    "metadata": {
+      "productName": "Hamburguesa Clásica",
+      "currentStock": 5,
+      "minStock": 10
+    }
+  },
+  {
+    "type": "INVENTORY_OUT_OF_STOCK",
+    "title": "Producto agotado",
+    "message": "El producto 'Papas Fritas Grandes' está agotado",
+    "priority": "URGENT",
+    "isRead": false,
+    "relatedType": "product",
+    "relatedId": "product-2",
+    "metadata": {
+      "productName": "Papas Fritas Grandes",
+      "currentStock": 0
+    }
+  },
+  {
+    "type": "INVENTORY_RESTOCKED",
+    "title": "Inventario reabastecido",
+    "message": "Se agregaron 50 unidades de 'Coca Cola 500ml' al inventario",
+    "priority": "LOW",
+    "isRead": true,
+    "relatedType": "product",
+    "relatedId": "product-3",
+    "metadata": {
+      "productName": "Coca Cola 500ml",
+      "quantityAdded": 50,
+      "newStock": 120
+    }
+  },
+  {
+    "type": "ORDER_DELAYED",
+    "title": "Pedido retrasado",
+    "message": "El pedido #1225 está tardando más del tiempo estimado (30+ min)",
+    "priority": "URGENT",
+    "isRead": false,
+    "relatedType": "order",
+    "relatedId": "order-4",
+    "metadata": {
+      "orderNumber": "1225",
+      "estimatedTime": 20,
+      "currentTime": 35
+    }
+  },
+  {
+    "type": "DISCOUNT_EXPIRING",
+    "title": "Descuento próximo a vencer",
+    "message": "El descuento '20% OFF Hamburguesas' vence mañana",
+    "priority": "MEDIUM",
+    "isRead": false,
+    "relatedType": "discount",
+    "relatedId": "discount-1",
+    "metadata": {
+      "discountName": "20% OFF Hamburguesas",
+      "expiryDate": "2025-10-22"
+    }
+  },
+  {
+    "type": "DISCOUNT_HIGH_USAGE",
+    "title": "Descuento con alto uso",
+    "message": "El descuento 'PROMO2X1' ha sido utilizado 50 veces hoy",
+    "priority": "LOW",
+    "isRead": true,
+    "relatedType": "discount",
+    "relatedId": "discount-2",
+    "metadata": {
+      "discountCode": "PROMO2X1",
+      "usageCount": 50,
+      "revenue": 1250.00
+    }
+  },
+  {
+    "type": "CUSTOMER_REGISTERED",
+    "title": "Nuevo cliente registrado",
+    "message": "Juan Pérez se ha registrado en el sistema",
+    "priority": "LOW",
+    "isRead": true,
+    "relatedType": "customer",
+    "relatedId": "customer-1",
+    "metadata": {
+      "customerName": "Juan Pérez",
+      "email": "juan.perez@email.com"
+    }
+  },
+  {
+    "type": "PAYMENT_RECEIVED",
+    "title": "Pago recibido",
+    "message": "Se recibió un pago de $85.00 por el pedido #1229",
+    "priority": "MEDIUM",
+    "isRead": true,
+    "relatedType": "order",
+    "relatedId": "order-5",
+    "metadata": {
+      "amount": 85.00,
+      "paymentMethod": "Tarjeta de crédito",
+      "orderNumber": "1229"
+    }
+  },
+  {
+    "type": "PRODUCT_CREATED",
+    "title": "Nuevo producto agregado",
+    "message": "Se agregó el producto 'Hamburguesa BBQ Premium' al menú",
+    "priority": "LOW",
+    "isRead": true,
+    "relatedType": "product",
+    "relatedId": "product-4",
+    "metadata": {
+      "productName": "Hamburguesa BBQ Premium",
+      "price": 12.99,
+      "category": "Hamburguesas"
+    }
+  },
+  {
+    "type": "REPORT_GENERATED",
+    "title": "Reporte generado",
+    "message": "El reporte de ventas del mes de Octubre está disponible",
+    "priority": "LOW",
+    "isRead": false,
+    "relatedType": "report",
+    "relatedId": "report-1",
+    "metadata": {
+      "reportType": "Ventas Mensuales",
+      "period": "Octubre 2025",
+      "totalSales": 15420.50
+    }
+  },
+  {
+    "type": "SYSTEM_ALERT",
+    "title": "Mantenimiento programado",
+    "message": "Se realizará mantenimiento del sistema el domingo de 2:00 AM a 4:00 AM",
+    "priority": "MEDIUM",
+    "isRead": false,
+    "relatedType": "system",
+    "relatedId": null,
+    "metadata": {
+      "maintenanceDate": "2025-10-27",
+      "startTime": "02:00",
+      "endTime": "04:00"
+    }
+  },
+  {
+    "type": "ORDER_PICKED_UP",
+    "title": "Pedido recogido por delivery",
+    "message": "El pedido #1232 fue recogido por el repartidor",
+    "priority": "MEDIUM",
+    "isRead": false,
+    "relatedType": "order",
+    "relatedId": "order-6",
+    "metadata": {
+      "orderNumber": "1232",
+      "deliveryPerson": "Carlos Rodríguez",
+      "estimatedDelivery": "19:15"
+    }
+  }
+]
+
+
+

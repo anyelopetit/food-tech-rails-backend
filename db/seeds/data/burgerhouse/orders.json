@@ -1,0 +1,1325 @@
+[
+  {
+    "orderNumber": "001",
+    "status": "DELIVERED",
+    "totalPrice": 19.48,
+    "subtotal": 15.98,
+    "taxAmount": 3.5,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Calle Falsa 123, CABA",
+    "estimatedTime": 30,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 2
+      }
+    ]
+  },
+  {
+    "orderNumber": "002",
+    "status": "DELIVERED",
+    "totalPrice": 20.48,
+    "subtotal": 19.48,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 1
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.5,
+        "totalPrice": 3.5,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "003",
+    "status": "DELIVERED",
+    "totalPrice": 17.48,
+    "subtotal": 15.99,
+    "taxAmount": 1.49,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Santa Fe 2500, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 13
+      }
+    ]
+  },
+  {
+    "orderNumber": "004",
+    "status": "DELIVERED",
+    "totalPrice": 25.47,
+    "subtotal": 23.98,
+    "taxAmount": 1.49,
+    "orderType": "DINE_IN",
+    "tableNumber": 5,
+    "estimatedTime": 25,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 5.99,
+        "totalPrice": 5.99,
+        "productIndex": 5
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "005",
+    "status": "DELIVERED",
+    "totalPrice": 32.96,
+    "subtotal": 30.97,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Belgrano 890, CABA",
+    "estimatedTime": 40,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 18.99,
+        "totalPrice": 18.99,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "006",
+    "status": "DELIVERED",
+    "totalPrice": 13.98,
+    "subtotal": 12.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 2.99,
+        "totalPrice": 2.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "007",
+    "status": "DELIVERED",
+    "totalPrice": 29.96,
+    "subtotal": 27.98,
+    "taxAmount": 1.98,
+    "orderType": "DINE_IN",
+    "tableNumber": 3,
+    "estimatedTime": 30,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 2,
+        "unitPrice": 10.99,
+        "totalPrice": 21.98,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 5.99,
+        "totalPrice": 5.99,
+        "productIndex": 4
+      }
+    ]
+  },
+  {
+    "orderNumber": "008",
+    "status": "DELIVERED",
+    "totalPrice": 35.96,
+    "subtotal": 33.97,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Corrientes 1234, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 16.99,
+        "totalPrice": 16.99,
+        "productIndex": 10
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 12.99,
+        "totalPrice": 12.99,
+        "productIndex": 12
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "009",
+    "status": "DELIVERED",
+    "totalPrice": 11.98,
+    "subtotal": 10.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 4
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 5.99,
+        "totalPrice": 5.99,
+        "productIndex": 5
+      }
+    ]
+  },
+  {
+    "orderNumber": "010",
+    "status": "DELIVERED",
+    "totalPrice": 23.97,
+    "subtotal": 21.98,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 7,
+    "estimatedTime": 25,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 1
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 5.99,
+        "totalPrice": 5.99,
+        "productIndex": 5
+      }
+    ]
+  },
+  {
+    "orderNumber": "011",
+    "status": "DELIVERED",
+    "totalPrice": 42.96,
+    "subtotal": 40.97,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Belgrano 890, CABA",
+    "estimatedTime": 40,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 2,
+        "unitPrice": 13.99,
+        "totalPrice": 27.98,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 12.99,
+        "totalPrice": 12.99,
+        "productIndex": 12
+      }
+    ]
+  },
+  {
+    "orderNumber": "012",
+    "status": "DELIVERED",
+    "totalPrice": 16.98,
+    "subtotal": 15.99,
+    "taxAmount": 0.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 13
+      }
+    ]
+  },
+  {
+    "orderNumber": "013",
+    "status": "DELIVERED",
+    "totalPrice": 28.97,
+    "subtotal": 26.98,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 2,
+    "estimatedTime": 30,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 11.99,
+        "totalPrice": 11.99,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.0,
+        "totalPrice": 7.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "014",
+    "status": "DELIVERED",
+    "totalPrice": 38.96,
+    "subtotal": 36.97,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Calle Falsa 123, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 18.99,
+        "totalPrice": 18.99,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "015",
+    "status": "DELIVERED",
+    "totalPrice": 14.98,
+    "subtotal": 13.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "016",
+    "status": "DELIVERED",
+    "totalPrice": 19.97,
+    "subtotal": 18.98,
+    "taxAmount": 0.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 4,
+    "estimatedTime": 25,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      }
+    ]
+  },
+  {
+    "orderNumber": "017",
+    "status": "DELIVERED",
+    "totalPrice": 33.96,
+    "subtotal": 31.98,
+    "taxAmount": 1.98,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Rivadavia 5678, CABA",
+    "estimatedTime": 40,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 16.99,
+        "totalPrice": 16.99,
+        "productIndex": 10
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "018",
+    "status": "DELIVERED",
+    "totalPrice": 22.97,
+    "subtotal": 20.98,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 11.99,
+        "totalPrice": 11.99,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 4
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "019",
+    "status": "DELIVERED",
+    "totalPrice": 30.96,
+    "subtotal": 28.97,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 6,
+    "estimatedTime": 30,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 1
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 12.99,
+        "totalPrice": 12.99,
+        "productIndex": 12
+      }
+    ]
+  },
+  {
+    "orderNumber": "020",
+    "status": "DELIVERED",
+    "totalPrice": 17.98,
+    "subtotal": 16.99,
+    "taxAmount": 0.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Santa Fe 2500, CABA",
+    "estimatedTime": 30,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 16.99,
+        "totalPrice": 16.99,
+        "productIndex": 10
+      }
+    ]
+  },
+  {
+    "orderNumber": "021",
+    "status": "DELIVERED",
+    "totalPrice": 25.97,
+    "subtotal": 23.98,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 25,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      }
+    ]
+  },
+  {
+    "orderNumber": "022",
+    "status": "DELIVERED",
+    "totalPrice": 45.96,
+    "subtotal": 43.97,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 8,
+    "estimatedTime": 35,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 2,
+        "unitPrice": 18.99,
+        "totalPrice": 37.98,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 5.99,
+        "totalPrice": 5.99,
+        "productIndex": 5
+      }
+    ]
+  },
+  {
+    "orderNumber": "023",
+    "status": "DELIVERED",
+    "totalPrice": 27.97,
+    "subtotal": 25.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Corrientes 1234, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 1
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      }
+    ]
+  },
+  {
+    "orderNumber": "024",
+    "status": "DELIVERED",
+    "totalPrice": 20.98,
+    "subtotal": 19.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 2,
+        "unitPrice": 4.99,
+        "totalPrice": 9.98,
+        "productIndex": 4
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 10.0,
+        "totalPrice": 10.0,
+        "productIndex": 0
+      }
+    ]
+  },
+  {
+    "orderNumber": "025",
+    "status": "DELIVERED",
+    "totalPrice": 37.96,
+    "subtotal": 35.97,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 1,
+    "estimatedTime": 30,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 16.99,
+        "totalPrice": 16.99,
+        "productIndex": 10
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 11.99,
+        "totalPrice": 11.99,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 6.99,
+        "totalPrice": 6.99,
+        "productIndex": 6
+      }
+    ]
+  },
+  {
+    "orderNumber": "026",
+    "status": "DELIVERED",
+    "totalPrice": 18.98,
+    "subtotal": 17.98,
+    "taxAmount": 1.0,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Calle Falsa 123, CABA",
+    "estimatedTime": 30,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "027",
+    "status": "DELIVERED",
+    "totalPrice": 24.97,
+    "subtotal": 22.98,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "028",
+    "status": "DELIVERED",
+    "totalPrice": 34.96,
+    "subtotal": 32.97,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 9,
+    "estimatedTime": 35,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 18.99,
+        "totalPrice": 18.99,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "029",
+    "status": "DELIVERED",
+    "totalPrice": 15.98,
+    "subtotal": 14.98,
+    "taxAmount": 1.0,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Belgrano 890, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 11.0,
+        "totalPrice": 11.0,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.98,
+        "totalPrice": 3.98,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "030",
+    "status": "DELIVERED",
+    "totalPrice": 26.97,
+    "subtotal": 24.98,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 13
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 4
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "031",
+    "status": "PREPARING",
+    "totalPrice": 21.98,
+    "subtotal": 19.99,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 12,
+    "estimatedTime": 25,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 11.99,
+        "totalPrice": 11.99,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      }
+    ]
+  },
+  {
+    "orderNumber": "032",
+    "status": "PREPARING",
+    "totalPrice": 29.97,
+    "subtotal": 27.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Santa Fe 2500, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "033",
+    "status": "PREPARING",
+    "totalPrice": 35.96,
+    "subtotal": 33.97,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 18.99,
+        "totalPrice": 18.99,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "034",
+    "status": "PREPARING",
+    "totalPrice": 23.97,
+    "subtotal": 21.98,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 5,
+    "estimatedTime": 30,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 16.99,
+        "totalPrice": 16.99,
+        "productIndex": 10
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 5
+      }
+    ]
+  },
+  {
+    "orderNumber": "035",
+    "status": "PREPARING",
+    "totalPrice": 31.96,
+    "subtotal": 29.97,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Rivadavia 5678, CABA",
+    "estimatedTime": 40,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 1
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "036",
+    "status": "PREPARING",
+    "totalPrice": 18.98,
+    "subtotal": 17.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 12.99,
+        "totalPrice": 12.99,
+        "productIndex": 12
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 4
+      }
+    ]
+  },
+  {
+    "orderNumber": "037",
+    "status": "READY",
+    "totalPrice": 16.98,
+    "subtotal": 15.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 5
+      }
+    ]
+  },
+  {
+    "orderNumber": "038",
+    "status": "READY",
+    "totalPrice": 27.97,
+    "subtotal": 25.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Corrientes 1234, CABA",
+    "estimatedTime": 30,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "039",
+    "status": "READY",
+    "totalPrice": 20.98,
+    "subtotal": 19.98,
+    "taxAmount": 1.0,
+    "orderType": "DINE_IN",
+    "tableNumber": 3,
+    "estimatedTime": 20,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 11.99,
+        "totalPrice": 11.99,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      }
+    ]
+  },
+  {
+    "orderNumber": "040",
+    "status": "READY",
+    "totalPrice": 33.96,
+    "subtotal": 31.97,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 18.99,
+        "totalPrice": 18.99,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 12.99,
+        "totalPrice": 12.99,
+        "productIndex": 12
+      }
+    ]
+  },
+  {
+    "orderNumber": "041",
+    "status": "NEW",
+    "totalPrice": 14.98,
+    "subtotal": 13.99,
+    "taxAmount": 0.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 7,
+    "estimatedTime": 25,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "042",
+    "status": "NEW",
+    "totalPrice": 25.97,
+    "subtotal": 23.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Belgrano 890, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 1
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 7.99,
+        "totalPrice": 7.99,
+        "productIndex": 6
+      }
+    ]
+  },
+  {
+    "orderNumber": "043",
+    "status": "NEW",
+    "totalPrice": 19.97,
+    "subtotal": 17.98,
+    "taxAmount": 1.99,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 13.99,
+        "totalPrice": 13.99,
+        "productIndex": 8
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "044",
+    "status": "NEW",
+    "totalPrice": 28.96,
+    "subtotal": 26.97,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 10,
+    "estimatedTime": 30,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 16.99,
+        "totalPrice": 16.99,
+        "productIndex": 10
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      }
+    ]
+  },
+  {
+    "orderNumber": "045",
+    "status": "NEW",
+    "totalPrice": 22.97,
+    "subtotal": 20.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Santa Fe 2500, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 11.99,
+        "totalPrice": 11.99,
+        "productIndex": 9
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 4
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "046",
+    "status": "CONFIRMED",
+    "totalPrice": 17.98,
+    "subtotal": 16.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 20,
+    "customerIndex": 3,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 12.99,
+        "totalPrice": 12.99,
+        "productIndex": 12
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "047",
+    "status": "CONFIRMED",
+    "totalPrice": 31.96,
+    "subtotal": 29.97,
+    "taxAmount": 1.99,
+    "orderType": "DINE_IN",
+    "tableNumber": 8,
+    "estimatedTime": 30,
+    "customerIndex": 0,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 18.99,
+        "totalPrice": 18.99,
+        "productIndex": 11
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 5.99,
+        "totalPrice": 5.99,
+        "productIndex": 5
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.99,
+        "totalPrice": 4.99,
+        "productIndex": 4
+      }
+    ]
+  },
+  {
+    "orderNumber": "048",
+    "status": "CONFIRMED",
+    "totalPrice": 24.97,
+    "subtotal": 22.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Corrientes 1234, CABA",
+    "estimatedTime": 40,
+    "customerIndex": 1,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 15.99,
+        "totalPrice": 15.99,
+        "productIndex": 13
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 6.99,
+        "totalPrice": 6.99,
+        "productIndex": 6
+      }
+    ]
+  },
+  {
+    "orderNumber": "049",
+    "status": "CANCELLED",
+    "totalPrice": 26.97,
+    "subtotal": 24.98,
+    "taxAmount": 1.99,
+    "orderType": "DELIVERY",
+    "deliveryAddress": "Av. Santa Fe 2500, CABA",
+    "estimatedTime": 35,
+    "customerIndex": 2,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 9.99,
+        "totalPrice": 9.99,
+        "productIndex": 7
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 4.0,
+        "totalPrice": 4.0,
+        "productIndex": 3
+      }
+    ]
+  },
+  {
+    "orderNumber": "050",
+    "status": "CANCELLED",
+    "totalPrice": 15.98,
+    "subtotal": 14.98,
+    "taxAmount": 1.0,
+    "orderType": "TAKEAWAY",
+    "estimatedTime": 15,
+    "customerIndex": 4,
+    "orderItems": [
+      {
+        "quantity": 1,
+        "unitPrice": 10.99,
+        "totalPrice": 10.99,
+        "productIndex": 0
+      },
+      {
+        "quantity": 1,
+        "unitPrice": 3.99,
+        "totalPrice": 3.99,
+        "productIndex": 3
+      }
+    ]
+  }
+]

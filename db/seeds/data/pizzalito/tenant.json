@@ -1,0 +1,10 @@
+{
+  "name": "Pizza Lito",
+  "subdomain": "pizzalito",
+  "schema": "restaurant_pizzalito",
+  "address": "123 Main St, City",
+  "phone": "+1234567890",
+  "email": "info@pizzalito.com",
+  "description": "The best pizza in town",
+  "isActive": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Burgerhouse",
+  "subdomain": "burgerhouse",
+  "schema": "restaurant_burgerhouse",
+  "address": "456 Burger Ave, City",
+  "phone": "+1987654321",
+  "email": "info@burgerhouse.com",
+  "description": "The best burgers in town",
+  "isActive": true
+}

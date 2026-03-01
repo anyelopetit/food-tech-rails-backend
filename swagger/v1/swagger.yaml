@@ -1,0 +1,1198 @@
+---
+openapi: 3.0.1
+info:
+  title: Food Tech API V1
+  version: v1
+paths:
+  "/api/v1/analytics/dashboard/summary":
+    get:
+      summary: get dashboard summary
+      tags:
+      - Analytics
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters:
+      - name: startDate
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: endDate
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/analytics/sales/chart":
+    get:
+      summary: get sales chart data
+      tags:
+      - Analytics
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters:
+      - name: startDate
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: endDate
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: interval
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/audit_logs":
+    get:
+      summary: list audit logs
+      tags:
+      - Audit Logs
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/auth/login":
+    post:
+      summary: login tenant or user
+      tags:
+      - Auth
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+                subdomain:
+                  type: string
+              required:
+              - email
+              - password
+  "/api/v1/auth/register":
+    post:
+      summary: register user
+      tags:
+      - Auth
+      parameters:
+      - name: X-Tenant-Subdomain
+        in: header
+        required: true
+        schema:
+          type: string
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+                firstName:
+                  type: string
+                lastName:
+                  type: string
+                phone:
+                  type: string
+                role:
+                  type: string
+              required:
+              - email
+              - password
+              - firstName
+  "/api/v1/auth/superadmin/login":
+    post:
+      summary: login superadmin
+      tags:
+      - Auth
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+              required:
+              - email
+              - password
+  "/api/v1/auth/profile":
+    get:
+      summary: get profile
+      tags:
+      - Auth
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update profile
+      tags:
+      - Auth
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                firstName:
+                  type: string
+                lastName:
+                  type: string
+  "/api/v1/categories":
+    get:
+      summary: list categories
+      tags:
+      - Categories
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create category
+      tags:
+      - Categories
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                description:
+                  type: string
+                station:
+                  type: string
+                  enum:
+                  - grill
+                  - fryer
+                  - salad
+                  - drinks
+                  - pizza
+                  - kitchen
+                  - bar
+              required:
+              - name
+  "/api/v1/categories/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show category
+      tags:
+      - Categories
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update category
+      tags:
+      - Categories
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+    delete:
+      summary: delete category
+      tags:
+      - Categories
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/customers":
+    get:
+      summary: list customers
+      tags:
+      - Customers
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters:
+      - name: search
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create customer
+      tags:
+      - Customers
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                phone:
+                  type: string
+                email:
+                  type: string
+              required:
+              - name
+              - phone
+  "/api/v1/customers/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show customer
+      tags:
+      - Customers
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update customer
+      tags:
+      - Customers
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+  "/api/v1/customers/phone/{phone}":
+    parameters:
+    - name: phone
+      in: path
+      description: phone number
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show customer by phone
+      tags:
+      - Customers
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/digital_menu/config":
+    get:
+      summary: get digital menu config
+      tags:
+      - Digital Menu
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update digital menu config
+      tags:
+      - Digital Menu
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                primaryColor:
+                  type: string
+                secondaryColor:
+                  type: string
+                bannerUrl:
+                  type: string
+                isActive:
+                  type: boolean
+                socialLinks:
+                  type: object
+  "/api/v1/digital_menu/public_config/{subdomain}":
+    parameters:
+    - name: subdomain
+      in: path
+      description: subdomain
+      required: true
+      schema:
+        type: string
+    get:
+      summary: get public config by subdomain
+      tags:
+      - Digital Menu
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/digital_menu/create_order":
+    post:
+      summary: create public order
+      tags:
+      - Digital Menu
+      parameters:
+      - name: X-Tenant-Subdomain
+        in: header
+        required: true
+        schema:
+          type: string
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                customerName:
+                  type: string
+                customerPhone:
+                  type: string
+                items:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      productId:
+                        type: string
+                      quantity:
+                        type: integer
+                      notes:
+                        type: string
+              required:
+              - customerName
+              - customerPhone
+              - items
+  "/api/v1/notification_settings":
+    get:
+      summary: get notification settings for current user
+      tags:
+      - Notification Settings
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update notification settings
+      tags:
+      - Notification Settings
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                orderUpdates:
+                  type: boolean
+                stockAlerts:
+                  type: boolean
+                dailyReports:
+                  type: boolean
+                promotions:
+                  type: boolean
+  "/api/v1/notifications":
+    get:
+      summary: list notifications
+      tags:
+      - Notifications
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/notifications/unread/count":
+    get:
+      summary: get unread notifications count
+      tags:
+      - Notifications
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/notifications/read-all":
+    post:
+      summary: mark all as read
+      tags:
+      - Notifications
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/notifications/{id}/read":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    patch:
+      summary: mark single notification as read
+      tags:
+      - Notifications
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/orders":
+    get:
+      summary: list orders
+      tags:
+      - Orders
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters:
+      - name: status
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: type
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create order
+      tags:
+      - Orders
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                orderType:
+                  type: string
+                  enum:
+                  - dine_in
+                  - takeaway
+                  - delivery
+                items:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      productId:
+                        type: string
+                      quantity:
+                        type: integer
+                      notes:
+                        type: string
+                subtotal:
+                  type: number
+                taxAmount:
+                  type: number
+                totalPrice:
+                  type: number
+              required:
+              - orderType
+              - items
+              - totalPrice
+  "/api/v1/orders/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show order
+      tags:
+      - Orders
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    patch:
+      summary: update order status
+      tags:
+      - Orders
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                status:
+                  type: string
+  "/api/v1/payments":
+    post:
+      summary: create payment
+      tags:
+      - Payments
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                orderId:
+                  type: string
+                amount:
+                  type: number
+                method:
+                  type: string
+                  enum:
+                  - cash
+                  - card
+                  - transfer
+                  - other
+              required:
+              - orderId
+              - amount
+              - method
+  "/api/v1/payments/order/{orderId}":
+    parameters:
+    - name: orderId
+      in: path
+      description: order id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: get payments by order
+      tags:
+      - Payments
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/products":
+    get:
+      summary: list products
+      tags:
+      - Products
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters:
+      - name: category_id
+        in: query
+        required: false
+        schema:
+          type: string
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create product
+      tags:
+      - Products
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                price:
+                  type: number
+                categoryId:
+                  type: string
+              required:
+              - name
+              - price
+              - categoryId
+  "/api/v1/products/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show product
+      tags:
+      - Products
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update product
+      tags:
+      - Products
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                price:
+                  type: number
+    delete:
+      summary: delete product
+      tags:
+      - Products
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/raw_materials":
+    get:
+      summary: list raw materials
+      tags:
+      - Raw Materials
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create raw material
+      tags:
+      - Raw Materials
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                unit:
+                  type: string
+                stock:
+                  type: number
+                minStock:
+                  type: number
+              required:
+              - name
+              - unit
+  "/api/v1/raw_materials/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show raw material
+      tags:
+      - Raw Materials
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update raw material
+      tags:
+      - Raw Materials
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                stock:
+                  type: number
+                minStock:
+                  type: number
+  "/api/v1/recipes":
+    get:
+      summary: list recipes
+      tags:
+      - Recipes
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create recipe
+      tags:
+      - Recipes
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                instructions:
+                  type: string
+                station:
+                  type: string
+                rawMaterials:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      rawMaterialId:
+                        type: string
+                      quantity:
+                        type: number
+              required:
+              - name
+              - station
+  "/api/v1/recipes/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show recipe
+      tags:
+      - Recipes
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    put:
+      summary: update recipe
+      tags:
+      - Recipes
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                instructions:
+                  type: string
+  "/api/v1/superadmin/dashboard_stats":
+    get:
+      summary: get superadmin dashboard stats
+      tags:
+      - Superadmin
+      security:
+      - bearer_auth: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/superadmin/system_stats":
+    get:
+      summary: get system stats
+      tags:
+      - Superadmin
+      security:
+      - bearer_auth: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/superadmin/impersonate/{userId}":
+    parameters:
+    - name: userId
+      in: path
+      description: User ID
+      required: true
+      schema:
+        type: string
+    post:
+      summary: impersonate user
+      tags:
+      - Superadmin
+      security:
+      - bearer_auth: []
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/tables":
+    get:
+      summary: list tables
+      tags:
+      - Tables
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create table
+      tags:
+      - Tables
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                floor:
+                  type: integer
+                seats:
+                  type: integer
+                shape:
+                  type: string
+              required:
+              - name
+  "/api/v1/tables/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    put:
+      summary: update table
+      tags:
+      - Tables
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                seats:
+                  type: integer
+  "/api/v1/tenants":
+    get:
+      summary: list tenants
+      tags:
+      - Tenants
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    post:
+      summary: create tenant
+      tags:
+      - Tenants
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                subdomain:
+                  type: string
+                schema:
+                  type: string
+              required:
+              - name
+              - subdomain
+  "/api/v1/tenants/subdomain/{subdomain}":
+    parameters:
+    - name: subdomain
+      in: path
+      description: subdomain
+      required: true
+      schema:
+        type: string
+    get:
+      summary: get tenant by subdomain
+      tags:
+      - Tenants
+      responses:
+        '200':
+          description: returns success status
+  "/api/v1/tenants/{id}":
+    parameters:
+    - name: id
+      in: path
+      description: id
+      required: true
+      schema:
+        type: string
+    get:
+      summary: show tenant
+      tags:
+      - Tenants
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      responses:
+        '200':
+          description: returns success status
+    patch:
+      summary: update tenant status
+      tags:
+      - Tenants
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '200':
+          description: returns success status
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                isActive:
+                  type: boolean
+  "/api/v1/uploads/image":
+    post:
+      summary: upload image
+      tags:
+      - Uploads
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: file
+        required: true
+  "/api/v1/uploads/banner":
+    post:
+      summary: upload banner
+      tags:
+      - Uploads
+      security:
+      - bearer_auth: []
+        tenant_header: []
+      parameters: []
+      responses:
+        '201':
+          description: returns created status
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: file
+        required: true
+components:
+  securitySchemes:
+    bearer_auth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    tenant_header:
+      type: apiKey
+      name: X-Tenant-Subdomain
+      in: header
+servers:
+- url: http://{defaultHost}
+  variables:
+    defaultHost:
+      default: localhost:3000

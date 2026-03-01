@@ -1,0 +1,181 @@
+{
+  "roles": [
+    {
+      "id": "role-admin",
+      "name": "ADMIN",
+      "description": "Administrador con acceso completo al sistema",
+      "permissions": [
+        "orders.create",
+        "orders.read",
+        "orders.update",
+        "orders.delete",
+        "products.create",
+        "products.read",
+        "products.update",
+        "products.delete",
+        "categories.create",
+        "categories.read",
+        "categories.update",
+        "categories.delete",
+        "discounts.create",
+        "discounts.read",
+        "discounts.update",
+        "discounts.delete",
+        "customers.create",
+        "customers.read",
+        "customers.update",
+        "customers.delete",
+        "payments.create",
+        "payments.read",
+        "payments.update",
+        "delivery.create",
+        "delivery.read",
+        "delivery.update",
+        "kitchen.read",
+        "kitchen.update",
+        "inventory.create",
+        "inventory.read",
+        "inventory.update",
+        "users.create",
+        "users.read",
+        "users.update",
+        "users.delete",
+        "reports.read",
+        "reports.export",
+        "billing.read",
+        "billing.create",
+        "billing.export",
+        "settings.read",
+        "settings.update",
+        "audit.read"
+      ]
+    },
+    {
+      "id": "role-waiter",
+      "name": "WAITER",
+      "description": "Mesero - toma pedidos y atiende mesas",
+      "permissions": [
+        "orders.create",
+        "orders.read",
+        "orders.update",
+        "products.read",
+        "categories.read",
+        "customers.create",
+        "customers.read",
+        "customers.update",
+        "discounts.read",
+        "payments.read"
+      ]
+    },
+    {
+      "id": "role-chef",
+      "name": "CHEF",
+      "description": "Chef - gestiona la cocina y preparación de pedidos",
+      "permissions": [
+        "orders.read",
+        "kitchen.read",
+        "kitchen.update",
+        "products.read",
+        "categories.read",
+        "inventory.read"
+      ]
+    },
+    {
+      "id": "role-seller",
+      "name": "SELLER",
+      "description": "Vendedor - gestiona ventas en punto de venta",
+      "permissions": [
+        "orders.create",
+        "orders.read",
+        "orders.update",
+        "products.read",
+        "categories.read",
+        "customers.create",
+        "customers.read",
+        "customers.update",
+        "discounts.read",
+        "discounts.update",
+        "payments.create",
+        "payments.read",
+        "billing.read",
+        "billing.create"
+      ]
+    },
+    {
+      "id": "role-delivery",
+      "name": "DELIVERY",
+      "description": "Repartidor - gestiona entregas de pedidos",
+      "permissions": [
+        "orders.read",
+        "orders.update",
+        "delivery.read",
+        "delivery.update",
+        "customers.read"
+      ]
+    },
+    {
+      "id": "role-cashier",
+      "name": "CASHIER",
+      "description": "Cajero - gestiona pagos y facturación",
+      "permissions": [
+        "orders.read",
+        "orders.update",
+        "products.read",
+        "customers.read",
+        "payments.create",
+        "payments.read",
+        "payments.update",
+        "billing.read",
+        "billing.create",
+        "reports.read"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@apetify.com",
+      "password": "Admin123!",
+      "firstName": "Admin",
+      "lastName": "Principal",
+      "role": "ADMIN"
+    },
+    {
+      "email": "mesero@apetify.com",
+      "password": "Mesero123!",
+      "firstName": "Juan",
+      "lastName": "Pérez",
+      "role": "WAITER"
+    },
+    {
+      "email": "chef@apetify.com",
+      "password": "Chef123!",
+      "firstName": "Carlos",
+      "lastName": "Ramírez",
+      "role": "CHEF"
+    },
+    {
+      "email": "vendedor@apetify.com",
+      "password": "Vendedor123!",
+      "firstName": "María",
+      "lastName": "González",
+      "role": "SELLER"
+    },
+    {
+      "email": "delivery@apetify.com",
+      "password": "Delivery123!",
+      "firstName": "Pedro",
+      "lastName": "Martínez",
+      "role": "DELIVERY"
+    },
+    {
+      "email": "cajero@apetify.com",
+      "password": "Cajero123!",
+      "firstName": "Ana",
+      "lastName": "López",
+      "role": "CASHIER"
+    }
+  ]
+}
+
+
+

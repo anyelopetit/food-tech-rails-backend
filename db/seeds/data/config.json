@@ -1,0 +1,52 @@
+{
+  "tenants": [
+    {
+      "id": "pizzalito",
+      "name": "Pizza Lito",
+      "files": {
+        "tenant": "pizzalito/tenant.json",
+        "users": "pizzalito/users.json",
+        "categories": "pizzalito/categories.json",
+        "rawMaterials": "pizzalito/rawMaterials.json",
+        "products": "pizzalito/products.json",
+        "additionals": "pizzalito/additionals.json",
+        "schedules": "pizzalito/schedules.json",
+        "deliveryZones": "pizzalito/deliveryZones.json"
+      }
+    },
+    {
+      "id": "burgerhouse",
+      "name": "Burgerhouse",
+      "files": {
+        "tenant": "burgerhouse/tenant.json",
+        "users": "burgerhouse/users.json",
+        "categories": "burgerhouse/categories.json",
+        "rawMaterials": "burgerhouse/rawMaterials.json",
+        "recipes": "burgerhouse/recipes.json",
+        "products": "burgerhouse/products.json",
+        "additionals": "burgerhouse/additionals.json",
+        "customers": "burgerhouse/customers.json",
+        "schedules": "burgerhouse/schedules.json",
+        "deliveryZones": "burgerhouse/deliveryZones.json",
+        "orders": "burgerhouse/orders.json"
+      }
+    },
+    {
+      "id": "demo",
+      "name": "Demo",
+      "files": {
+        "tenant": "burgerhouse/tenant.json",
+        "users": "burgerhouse/users.json",
+        "categories": "burgerhouse/categories.json",
+        "rawMaterials": "burgerhouse/rawMaterials.json",
+        "recipes": "burgerhouse/recipes.json",
+        "products": "burgerhouse/products.json",
+        "additionals": "burgerhouse/additionals.json",
+        "customers": "burgerhouse/customers.json",
+        "schedules": "burgerhouse/schedules.json",
+        "deliveryZones": "burgerhouse/deliveryZones.json",
+        "orders": "burgerhouse/orders.json"
+      }
+    }
+  ]
+}

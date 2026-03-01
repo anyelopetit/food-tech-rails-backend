@@ -1,0 +1,224 @@
+[
+  {
+    "name": "Burgerhouse Clásica",
+    "description": "The classic house burger",
+    "price": 10.99,
+    "cost": 5.5,
+    "categoryIndex": 0,
+    "tags": ["burger", "classic"],
+    "stock": 50,
+    "station": "GRILL",
+    "type": "basic",
+    "imageUrl": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg"
+  },
+  {
+    "name": "Burger Doble Carne",
+    "description": "For the hungry ones, double everything",
+    "price": 15.99,
+    "cost": 8.0,
+    "categoryIndex": 0,
+    "tags": ["burger", "double"],
+    "stock": 30,
+    "station": "GRILL",
+    "type": "basic",
+    "imageUrl": "https://images.pexels.com/photos/3915906/pexels-photo-3915906.jpeg"
+  },
+  {
+    "name": "Aros de Cebolla",
+    "description": "Crispy onion rings",
+    "price": 4.99,
+    "cost": 2.0,
+    "categoryIndex": 1,
+    "tags": ["side", "onion rings"],
+    "stock": 40,
+    "station": "FRYER",
+    "type": "basic",
+    "imageUrl": "https://user-gen-media-assets.s3.amazonaws.com/seedream_images/287949ca-66b3-4d68-b800-492001d3f558.png"
+  },
+  {
+    "name": "Limonada",
+    "description": "Freshly squeezed lemonade",
+    "price": 3.5,
+    "cost": 1.5,
+    "categoryIndex": 2,
+    "tags": ["drink", "lemonade"],
+    "stock": 60,
+    "station": "DRINKS",
+    "type": "basic",
+    "imageUrl": "https://images.pexels.com/photos/2109099/pexels-photo-2109099.jpeg"
+  },
+  {
+    "name": "Papas Fritas",
+    "description": "Papas fritas doradas y crujientes",
+    "price": 4.99,
+    "cost": 1.2,
+    "tags": ["papas", "entrada", "acompañamiento"],
+    "stock": 50,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 1,
+    "station": "FRYER",
+    "type": "recipe",
+    "recipeIndexes": [0],
+    "imageUrl": "https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg",
+    "variations": [
+      { "name": "Pequeña", "priceModifier": -1.5, "isDefault": false },
+      { "name": "Mediana", "priceModifier": 0, "isDefault": true },
+      { "name": "Grande", "priceModifier": 2, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Papas Rústicas",
+    "description": "Papas rústicas con piel, condimentadas",
+    "price": 5.99,
+    "cost": 1.8,
+    "tags": ["papas", "rusticas", "acompañamiento"],
+    "stock": 40,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 1,
+    "station": "FRYER",
+    "type": "recipe",
+    "recipeIndexes": [1],
+    "variations": [
+      { "name": "Pequeña", "priceModifier": -1.5, "isDefault": false },
+      { "name": "Mediana", "priceModifier": 0, "isDefault": true },
+      { "name": "Grande", "priceModifier": 2, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Dedos de Mozzarella",
+    "description": "Bastones de mozzarella empanados y fritos",
+    "price": 7.99,
+    "cost": 3.2,
+    "tags": ["queso", "empanado", "entrada"],
+    "stock": 30,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 1,
+    "station": "FRYER",
+    "type": "recipe",
+    "recipeIndexes": [2]
+  },
+  {
+    "name": "Hamburguesa Clásica Simple",
+    "description": "Hamburguesa clásica con carne de res, lechuga, tomate",
+    "price": 9.99,
+    "cost": 4.8,
+    "tags": ["hamburguesa", "clasica", "res"],
+    "stock": 25,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "GRILL",
+    "type": "recipe",
+    "recipeIndexes": [5, 0],
+    "variations": [
+      { "name": "Simple", "priceModifier": 0, "isDefault": true },
+      { "name": "Con Papas Rústicas", "priceModifier": 2, "isDefault": false }
+    ]
+  },
+  {
+    "name": "BBQ Bacon Burger",
+    "description": "Hamburguesa con tocino crujiente y salsa BBQ",
+    "price": 13.99,
+    "cost": 7.2,
+    "tags": ["hamburguesa", "bacon", "bbq"],
+    "stock": 20,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "GRILL",
+    "type": "recipe",
+    "recipeIndexes": [6, 0],
+    "variations": [
+      { "name": "Simple", "priceModifier": 0, "isDefault": true },
+      { "name": "Con Papas Rústicas", "priceModifier": 2, "isDefault": false },
+      { "name": "Combo Completo (con bebida)", "priceModifier": 3.5, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Chicken Crispy Burger",
+    "description": "Hamburguesa de pollo empanado crujiente",
+    "price": 11.99,
+    "cost": 5.8,
+    "tags": ["hamburguesa", "pollo", "crispy"],
+    "stock": 22,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "GRILL",
+    "type": "recipe",
+    "recipeIndexes": [7, 0],
+    "variations": [
+      { "name": "Simple", "priceModifier": 0, "isDefault": true },
+      { "name": "Con Dedos de Mozzarella", "priceModifier": 4, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Blue Cheese Gourmet",
+    "description": "Hamburguesa gourmet con queso azul y aguacate",
+    "price": 16.99,
+    "cost": 8.5,
+    "tags": ["hamburguesa", "gourmet", "queso azul"],
+    "stock": 15,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "GRILL",
+    "type": "recipe",
+    "recipeIndexes": [8, 0],
+    "variations": [
+      { "name": "Simple", "priceModifier": 0, "isDefault": true },
+      { "name": "Con Papas Rústicas", "priceModifier": 2, "isDefault": false },
+      { "name": "Combo Premium", "priceModifier": 5, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Double Cheddar Deluxe",
+    "description": "Hamburguesa con doble carne y abundante cheddar",
+    "price": 18.99,
+    "cost": 9.2,
+    "tags": ["hamburguesa", "doble", "cheddar"],
+    "stock": 18,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "GRILL",
+    "type": "recipe",
+    "recipeIndexes": [9, 0],
+    "variations": [
+      { "name": "Simple", "priceModifier": 0, "isDefault": true },
+      { "name": "Con Papas Rústicas", "priceModifier": 2, "isDefault": false },
+      { "name": "Mega Combo", "priceModifier": 6, "isDefault": false }
+    ]
+  },
+  {
+    "name": "Bandeja de Entradas",
+    "description": "Bandeja con papas fritas y aros de cebolla para compartir",
+    "price": 12.99,
+    "cost": 3.3,
+    "tags": ["entrada", "compartir", "bandeja"],
+    "stock": 30,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 1,
+    "station": "FRYER",
+    "type": "recipe",
+    "recipeIndexes": [0, 3]
+  },
+  {
+    "name": "Combo Resuelto",
+    "description": "Hamburguesa clásica, papas fritas y limonada - Todo incluido",
+    "price": 15.99,
+    "cost": 7.8,
+    "tags": ["combo", "completo", "hamburguesa", "bebida"],
+    "stock": 25,
+    "isVisible": true,
+    "isAvailable": true,
+    "categoryIndex": 0,
+    "station": "GRILL",
+    "type": "recipe",
+    "recipeIndexes": [5, 0, 10]
+  }
+]

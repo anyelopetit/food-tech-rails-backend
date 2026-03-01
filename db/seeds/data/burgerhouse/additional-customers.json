@@ -1,0 +1,143 @@
+[
+  {
+    "name": "Ana García",
+    "phone": "+54 9 11 4444-5555",
+    "email": "ana.garcia@gmail.com",
+    "address": "Av. Callao 456, CABA",
+    "document": "33.111.222"
+  },
+  {
+    "name": "Roberto Silva",
+    "phone": "+54 9 11 7777-8888",
+    "email": "roberto.silva@hotmail.com",
+    "address": "Av. Córdoba 789, CABA",
+    "document": "37.222.333"
+  },
+  {
+    "name": "Valeria López",
+    "phone": "+54 9 11 9999-0000",
+    "email": "valeria.lopez@yahoo.com",
+    "address": "Av. Pueyrredón 321, CABA",
+    "document": "39.333.444"
+  },
+  {
+    "name": "Javier Morales",
+    "phone": "+54 9 11 1111-2222",
+    "email": "javier.morales@outlook.com",
+    "address": "Av. Cabildo 654, CABA",
+    "document": "41.444.555"
+  },
+  {
+    "name": "Camila Rojas",
+    "phone": "+54 9 11 3333-4444",
+    "email": "camila.rojas@gmail.com",
+    "address": "Av. Las Heras 987, CABA",
+    "document": "34.555.666"
+  },
+  {
+    "name": "Fernando Castro",
+    "phone": "+54 9 11 5555-6666",
+    "email": "fernando.castro@gmail.com",
+    "address": "Av. Libertador 1234, CABA",
+    "document": "38.666.777"
+  },
+  {
+    "name": "Sofía Méndez",
+    "phone": "+54 9 11 7777-9999",
+    "email": "sofia.mendez@hotmail.com",
+    "address": "Av. del Libertador 567, CABA",
+    "document": "40.777.888"
+  },
+  {
+    "name": "Pablo Díaz",
+    "phone": "+54 9 11 8888-1111",
+    "email": "pablo.diaz@yahoo.com",
+    "address": "Av. Figueroa Alcorta 890, CABA",
+    "document": "35.888.999"
+  },
+  {
+    "name": "Gabriela Torres",
+    "phone": "+54 9 11 2222-3333",
+    "email": "gabriela.torres@outlook.com",
+    "address": "Av. Scalabrini Ortiz 234, CABA",
+    "document": "39.999.000"
+  },
+  {
+    "name": "Andrés Ramírez",
+    "phone": "+54 9 11 4444-6666",
+    "email": "andres.ramirez@gmail.com",
+    "address": "Av. Juan B. Justo 567, CABA",
+    "document": "42.000.111"
+  },
+  {
+    "name": "Florencia Vega",
+    "phone": "+54 9 11 6666-7777",
+    "email": "florencia.vega@gmail.com",
+    "address": "Av. Warnes 890, CABA",
+    "document": "36.111.222"
+  },
+  {
+    "name": "Mateo Sánchez",
+    "phone": "+54 9 11 8888-9999",
+    "email": "mateo.sanchez@hotmail.com",
+    "address": "Av. Corrientes 2345, CABA",
+    "document": "41.222.333"
+  },
+  {
+    "name": "Valentina Ruiz",
+    "phone": "+54 9 11 1111-3333",
+    "email": "valentina.ruiz@yahoo.com",
+    "address": "Av. Santa Fe 3456, CABA",
+    "document": "34.333.444"
+  },
+  {
+    "name": "Santiago Herrera",
+    "phone": "+54 9 11 3333-5555",
+    "email": "santiago.herrera@gmail.com",
+    "address": "Av. Belgrano 1234, CABA",
+    "document": "38.444.555"
+  },
+  {
+    "name": "Isabella Navarro",
+    "phone": "+54 9 11 5555-7777",
+    "email": "isabella.navarro@outlook.com",
+    "address": "Av. Rivadavia 6789, CABA",
+    "document": "40.555.666"
+  },
+  {
+    "name": "Lucas Ortiz",
+    "phone": "+54 9 11 7777-1111",
+    "email": "lucas.ortiz@gmail.com",
+    "address": "Av. Acoyte 345, CABA",
+    "document": "37.666.777"
+  },
+  {
+    "name": "Martina Flores",
+    "phone": "+54 9 11 9999-2222",
+    "email": "martina.flores@hotmail.com",
+    "address": "Av. Gaona 678, CABA",
+    "document": "43.777.888"
+  },
+  {
+    "name": "Nicolás Romero",
+    "phone": "+54 9 11 2222-4444",
+    "email": "nicolas.romero@yahoo.com",
+    "address": "Av. Triunvirato 901, CABA",
+    "document": "35.888.999"
+  },
+  {
+    "name": "Emma Jiménez",
+    "phone": "+54 9 11 4444-7777",
+    "email": "emma.jimenez@gmail.com",
+    "address": "Av. Forest 234, CABA",
+    "document": "39.999.111"
+  },
+  {
+    "name": "Tomás Gutiérrez",
+    "phone": "+54 9 11 6666-8888",
+    "email": "tomas.gutierrez@outlook.com",
+    "address": "Av. Álvarez Thomas 567, CABA",
+    "document": "42.111.222"
+  }
+]
+

@@ -1,0 +1,178 @@
+[
+  {
+    "name": "Papas Fritas Clásicas",
+    "description": "Papas fritas doradas y crujientes",
+    "instructions": "Cortar papas en bastones, freír en aceite a 180°C por 4-5 minutos",
+    "preparationTime": 8,
+    "servings": 1,
+    "cost": 1.2,
+    "station": "FRYER",
+    "type": "side",
+    "rawMaterials": [
+      { "rawMaterialIndex": 2, "quantity": 0.15 },
+      { "rawMaterialIndex": 20, "quantity": 0.05 },
+      { "rawMaterialIndex": 21, "quantity": 0.005 }
+    ]
+  },
+  {
+    "name": "Papas Rústicas",
+    "description": "Papas rústicas con piel, condimentadas",
+    "instructions": "Cortar papas con piel en gajos, sazonar y freír a 170°C por 6-7 minutos",
+    "preparationTime": 10,
+    "servings": 1,
+    "cost": 1.8,
+    "station": "FRYER",
+    "type": "side",
+    "rawMaterials": [
+      { "rawMaterialIndex": 19, "quantity": 0.18 },
+      { "rawMaterialIndex": 20, "quantity": 0.06 },
+      { "rawMaterialIndex": 21, "quantity": 0.008 }
+    ]
+  },
+  {
+    "name": "Dedos de Mozzarella",
+    "description": "Bastones de mozzarella empanados y fritos",
+    "instructions": "Cortar mozzarella en bastones, empanizar y freír hasta dorar",
+    "preparationTime": 12,
+    "servings": 1,
+    "cost": 3.2,
+    "station": "FRYER",
+    "type": "side",
+    "rawMaterials": [
+      { "rawMaterialIndex": 7, "quantity": 0.12 },
+      { "rawMaterialIndex": 22, "quantity": 0.03 },
+      { "rawMaterialIndex": 23, "quantity": 1 },
+      { "rawMaterialIndex": 20, "quantity": 0.05 }
+    ]
+  },
+  {
+    "name": "Aros de Cebolla Premium",
+    "description": "Aros de cebolla empanados con cerveza",
+    "instructions": "Cortar cebolla en aros, preparar masa con cerveza, empanizar y freír",
+    "preparationTime": 15,
+    "servings": 1,
+    "cost": 2.1,
+    "station": "FRYER",
+    "type": "side",
+    "rawMaterials": [
+      { "rawMaterialIndex": 12, "quantity": 0.15 },
+      { "rawMaterialIndex": 22, "quantity": 0.04 },
+      { "rawMaterialIndex": 23, "quantity": 1 },
+      { "rawMaterialIndex": 20, "quantity": 0.06 }
+    ]
+  },
+  {
+    "name": "Nuggets de Pollo",
+    "description": "Trozos de pollo empanados y dorados",
+    "instructions": "Cortar pollo en trozos, empanizar y freír hasta cocinar completamente",
+    "preparationTime": 18,
+    "servings": 1,
+    "cost": 4.5,
+    "station": "FRYER",
+    "type": "side",
+    "rawMaterials": [
+      { "rawMaterialIndex": 4, "quantity": 0.15 },
+      { "rawMaterialIndex": 22, "quantity": 0.05 },
+      { "rawMaterialIndex": 23, "quantity": 1 },
+      { "rawMaterialIndex": 20, "quantity": 0.05 }
+    ]
+  },
+  {
+    "name": "Hamburguesa Clásica Base",
+    "description": "Base para hamburguesa clásica con carne de res",
+    "instructions": "Formar medallón de carne, sazonar, cocinar a la plancha 4 min por lado",
+    "preparationTime": 12,
+    "servings": 1,
+    "cost": 4.8,
+    "station": "GRILL",
+    "type": "burger",
+    "rawMaterials": [
+      { "rawMaterialIndex": 1, "quantity": 0.15 },
+      { "rawMaterialIndex": 0, "quantity": 1 },
+      { "rawMaterialIndex": 9, "quantity": 0.02 },
+      { "rawMaterialIndex": 10, "quantity": 0.03 },
+      { "rawMaterialIndex": 14, "quantity": 0.015 }
+    ]
+  },
+  {
+    "name": "Hamburguesa BBQ Bacon",
+    "description": "Hamburguesa con tocino crujiente y salsa BBQ",
+    "instructions": "Cocinar carne, añadir tocino crujiente y salsa BBQ, armar hamburguesa",
+    "preparationTime": 15,
+    "servings": 1,
+    "cost": 7.2,
+    "station": "GRILL",
+    "type": "burger",
+    "rawMaterials": [
+      { "rawMaterialIndex": 1, "quantity": 0.15 },
+      { "rawMaterialIndex": 0, "quantity": 1 },
+      { "rawMaterialIndex": 5, "quantity": 0.04 },
+      { "rawMaterialIndex": 17, "quantity": 0.02 },
+      { "rawMaterialIndex": 12, "quantity": 0.02 }
+    ]
+  },
+  {
+    "name": "Hamburguesa de Pollo Crispy",
+    "description": "Hamburguesa de pollo empanado crujiente",
+    "instructions": "Empanizar y freír pollo, armar con vegetales frescos",
+    "preparationTime": 18,
+    "servings": 1,
+    "cost": 5.8,
+    "station": "GRILL",
+    "type": "burger",
+    "rawMaterials": [
+      { "rawMaterialIndex": 4, "quantity": 0.12 },
+      { "rawMaterialIndex": 0, "quantity": 1 },
+      { "rawMaterialIndex": 22, "quantity": 0.03 },
+      { "rawMaterialIndex": 9, "quantity": 0.02 },
+      { "rawMaterialIndex": 14, "quantity": 0.02 }
+    ]
+  },
+  {
+    "name": "Hamburguesa Blue Cheese",
+    "description": "Hamburguesa gourmet con queso azul",
+    "instructions": "Cocinar carne, derretir queso azul, añadir aguacate y vegetales",
+    "preparationTime": 14,
+    "servings": 1,
+    "cost": 8.5,
+    "station": "GRILL",
+    "type": "burger",
+    "rawMaterials": [
+      { "rawMaterialIndex": 1, "quantity": 0.15 },
+      { "rawMaterialIndex": 0, "quantity": 1 },
+      { "rawMaterialIndex": 8, "quantity": 0.04 },
+      { "rawMaterialIndex": 13, "quantity": 0.5 },
+      { "rawMaterialIndex": 10, "quantity": 0.03 }
+    ]
+  },
+  {
+    "name": "Hamburguesa Doble Cheddar",
+    "description": "Hamburguesa con doble carne y cheddar",
+    "instructions": "Cocinar dos medallones, derretir cheddar abundante, armar hamburguesa",
+    "preparationTime": 16,
+    "servings": 1,
+    "cost": 9.2,
+    "station": "GRILL",
+    "type": "burger",
+    "rawMaterials": [
+      { "rawMaterialIndex": 1, "quantity": 0.3 },
+      { "rawMaterialIndex": 0, "quantity": 1 },
+      { "rawMaterialIndex": 6, "quantity": 0.08 },
+      { "rawMaterialIndex": 11, "quantity": 0.02 },
+      { "rawMaterialIndex": 15, "quantity": 0.015 }
+    ]
+  },
+  {
+    "name": "Limonada Fresca",
+    "description": "Limonada natural refrescante",
+    "instructions": "Exprimir limones, mezclar con agua y azúcar, servir con hielo",
+    "preparationTime": 5,
+    "servings": 1,
+    "cost": 1.5,
+    "station": "DRINKS",
+    "type": "drink",
+    "rawMaterials": [
+      { "rawMaterialIndex": 3, "quantity": 2 }
+    ]
+  }
+]

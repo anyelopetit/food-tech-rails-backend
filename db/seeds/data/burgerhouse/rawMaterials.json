@@ -1,0 +1,166 @@
+[
+  {
+    "name": "Pan de hamburguesa",
+    "unit": "unidad",
+    "stock": 200,
+    "minStock": 40
+  },
+  {
+    "name": "Carne de res molida",
+    "unit": "gramos",
+    "stock": 10000,
+    "minStock": 2000
+  },
+  {
+    "name": "Cebolla",
+    "unit": "gramos",
+    "stock": 3000,
+    "minStock": 500
+  },
+  {
+    "name": "Limones",
+    "unit": "unidad",
+    "stock": 100,
+    "minStock": 20
+  },
+  {
+    "name": "Carne de pollo molida",
+    "unit": "kg",
+    "stock": 8.5,
+    "minStock": 3,
+    "unitPrice": 9.5
+  },
+  {
+    "name": "Tocino",
+    "unit": "kg",
+    "stock": 3.2,
+    "minStock": 1.5,
+    "unitPrice": 15.8
+  },
+  {
+    "name": "Queso cheddar",
+    "unit": "kg",
+    "stock": 2.8,
+    "minStock": 1,
+    "unitPrice": 12.5
+  },
+  {
+    "name": "Queso mozzarella",
+    "unit": "kg",
+    "stock": 2.1,
+    "minStock": 1,
+    "unitPrice": 11.2
+  },
+  {
+    "name": "Queso azul",
+    "unit": "kg",
+    "stock": 1.5,
+    "minStock": 0.5,
+    "unitPrice": 18.9
+  },
+  {
+    "name": "Lechuga",
+    "unit": "unidad",
+    "stock": 15,
+    "minStock": 8,
+    "unitPrice": 1.8
+  },
+  {
+    "name": "Tomate",
+    "unit": "kg",
+    "stock": 5.5,
+    "minStock": 2,
+    "unitPrice": 3.2
+  },
+  {
+    "name": "Pepinillos",
+    "unit": "kg",
+    "stock": 2.3,
+    "minStock": 1,
+    "unitPrice": 8.5
+  },
+  {
+    "name": "Cebolla morada",
+    "unit": "kg",
+    "stock": 4.2,
+    "minStock": 2,
+    "unitPrice": 2.8
+  },
+  {
+    "name": "Aguacate",
+    "unit": "unidad",
+    "stock": 12,
+    "minStock": 6,
+    "unitPrice": 2.5
+  },
+  {
+    "name": "Mayonesa",
+    "unit": "kg",
+    "stock": 3.8,
+    "minStock": 1.5,
+    "unitPrice": 4.2
+  },
+  {
+    "name": "Ketchup",
+    "unit": "kg",
+    "stock": 2.9,
+    "minStock": 1,
+    "unitPrice": 3.8
+  },
+  {
+    "name": "Mostaza",
+    "unit": "kg",
+    "stock": 1.8,
+    "minStock": 0.5,
+    "unitPrice": 4.5
+  },
+  {
+    "name": "Salsa BBQ",
+    "unit": "L",
+    "stock": 2.5,
+    "minStock": 1,
+    "unitPrice": 6.8
+  },
+  {
+    "name": "Salsa chipotle",
+    "unit": "L",
+    "stock": 1.8,
+    "minStock": 0.8,
+    "unitPrice": 8.2
+  },
+  {
+    "name": "Papas rusticas",
+    "unit": "kg",
+    "stock": 15.5,
+    "minStock": 8,
+    "unitPrice": 3.5
+  },
+  {
+    "name": "Aceite de girasol",
+    "unit": "L",
+    "stock": 8.2,
+    "minStock": 4,
+    "unitPrice": 4.8
+  },
+  {
+    "name": "Sal de mar",
+    "unit": "kg",
+    "stock": 5.0,
+    "minStock": 2,
+    "unitPrice": 2.1
+  },
+  {
+    "name": "Pan rallado fino",
+    "unit": "kg",
+    "stock": 2.8,
+    "minStock": 1,
+    "unitPrice": 3.5
+  },
+  {
+    "name": "Huevos frescos",
+    "unit": "unidad",
+    "stock": 36,
+    "minStock": 12,
+    "unitPrice": 0.4
+  }
+]

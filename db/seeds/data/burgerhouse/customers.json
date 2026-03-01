@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Juan Pérez",
+    "phone": "+54 9 11 2345-6789",
+    "email": "juan.perez@gmail.com",
+    "address": "Calle Falsa 123, CABA",
+    "document": "35.456.789"
+  },
+  {
+    "name": "Lucía Gómez",
+    "phone": "+54 9 11 8765-4321",
+    "email": "lucia.gomez@hotmail.com",
+    "address": "Av. Corrientes 1234, CABA",
+    "document": "38.234.567"
+  },
+  {
+    "name": "Martín Rodriguez",
+    "phone": "+54 9 11 5555-1234",
+    "email": "martin.rodriguez@outlook.com",
+    "address": "Av. Santa Fe 2500, CABA",
+    "document": "40.123.456"
+  },
+  {
+    "name": "Carolina Fernández",
+    "phone": "+54 9 11 6789-4321",
+    "email": "caro.fernandez@yahoo.com",
+    "address": "Av. Rivadavia 5678, CABA",
+    "document": "36.987.654"
+  },
+  {
+    "name": "Diego Martínez",
+    "phone": "+54 9 11 3333-7890",
+    "email": "diego.martinez@gmail.com",
+    "address": "Av. Belgrano 890, CABA",
+    "document": "42.345.678"
+  }
+]

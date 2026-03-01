@@ -1,0 +1,20 @@
+[
+  {
+    "type": "DINE_IN",
+    "dayOfWeek": "MONDAY",
+    "openTime": "11:00",
+    "closeTime": "22:00"
+  },
+  {
+    "type": "DINE_IN",
+    "dayOfWeek": "TUESDAY",
+    "openTime": "11:00",
+    "closeTime": "22:00"
+  },
+  {
+    "type": "DELIVERY",
+    "dayOfWeek": "MONDAY",
+    "openTime": "11:00",
+    "closeTime": "21:00"
+  }
+]

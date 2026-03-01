@@ -1,0 +1,93 @@
+[
+  {
+    "category": "RENT",
+    "description": "Alquiler mensual del local comercial",
+    "amount": 5000.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "UTILITIES",
+    "description": "Electricidad",
+    "amount": 600.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "UTILITIES",
+    "description": "Agua y gas",
+    "amount": 400.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "UTILITIES",
+    "description": "Internet y teléfono",
+    "amount": 200.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "SALARIES",
+    "description": "Salario Chef Principal",
+    "amount": 4000.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "SALARIES",
+    "description": "Salario Cocineros (2)",
+    "amount": 5000.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "SALARIES",
+    "description": "Salario Meseros/Cajeros (2)",
+    "amount": 4000.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "SALARIES",
+    "description": "Salario Repartidores (2)",
+    "amount": 3000.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "SUPPLIES",
+    "description": "Material de limpieza",
+    "amount": 300.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "SUPPLIES",
+    "description": "Envases y embalaje",
+    "amount": 500.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "MARKETING",
+    "description": "Publicidad en redes sociales",
+    "amount": 300.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "MARKETING",
+    "description": "Promociones y descuentos",
+    "amount": 200.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "MAINTENANCE",
+    "description": "Mantenimiento de equipos",
+    "amount": 300.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "OTHER",
+    "description": "Seguros y licencias",
+    "amount": 400.00,
+    "recurrence": "MONTHLY"
+  },
+  {
+    "category": "OTHER",
+    "description": "Gastos administrativos",
+    "amount": 200.00,
+    "recurrence": "MONTHLY"
+  }
+]
+

@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Centro",
+    "polygonCoords": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [-58.3816, -34.6037],
+          [-58.3816, -34.6037],
+          [-58.3816, -34.6037],
+          [-58.3816, -34.6037]
+        ]
+      ]
+    },
+    "deliveryFee": 3.0,
+    "minOrderAmount": 15.0,
+    "estimatedTime": 30
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Masa de pizza",
+    "unit": "kg",
+    "stock": 10.5,
+    "minStock": 5,
+    "unitPrice": 2.5
+  },
+  {
+    "name": "Salsa de tomate",
+    "unit": "L",
+    "stock": 3.2,
+    "minStock": 2,
+    "unitPrice": 3.2
+  },
+  {
+    "name": "Mozzarella",
+    "unit": "kg",
+    "stock": 2.1,
+    "minStock": 3,
+    "unitPrice": 8.5
+  },
+  {
+    "name": "Albahaca",
+    "unit": "paquete",
+    "stock": 5,
+    "minStock": 2,
+    "unitPrice": 1.2
+  },
+  {
+    "name": "Carne molida",
+    "unit": "kg",
+    "stock": 15.2,
+    "minStock": 10,
+    "unitPrice": 12
+  },
+  {
+    "name": "Pan hamburguesa",
+    "unit": "unidad",
+    "stock": 80,
+    "minStock": 50,
+    "unitPrice": 0.75
+  },
+  {
+    "name": "Lechuga",
+    "unit": "unidad",
+    "stock": 12,
+    "minStock": 8,
+    "unitPrice": 1.5
+  },
+  {
+    "name": "Tomate",
+    "unit": "kg",
+    "stock": 8.5,
+    "minStock": 5,
+    "unitPrice": 3.2
+  },
+  {
+    "name": "Cebolla",
+    "unit": "kg",
+    "stock": 6.2,
+    "minStock": 4,
+    "unitPrice": 2.1
+  },
+  {
+    "name": "Queso cheddar",
+    "unit": "kg",
+    "stock": 1.8,
+    "minStock": 2.5,
+    "unitPrice": 9.5
+  },
+  {
+    "name": "Papas",
+    "unit": "kg",
+    "stock": 20.5,
+    "minStock": 15,
+    "unitPrice": 2.8
+  },
+  {
+    "name": "Aceite vegetal",
+    "unit": "L",
+    "stock": 5.5,
+    "minStock": 3,
+    "unitPrice": 4.5
+  },
+  {
+    "name": "Pechuga de pollo",
+    "unit": "kg",
+    "stock": 8.3,
+    "minStock": 5,
+    "unitPrice": 11.5
+  },
+  {
+    "name": "Pan rallado",
+    "unit": "kg",
+    "stock": 2.1,
+    "minStock": 1,
+    "unitPrice": 3.8
+  },
+  {
+    "name": "Huevos",
+    "unit": "unidad",
+    "stock": 30,
+    "minStock": 12,
+    "unitPrice": 0.35
+  }
+]

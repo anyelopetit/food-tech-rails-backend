@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Palermo",
+    "polygonCoords": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [-58.43, -34.58],
+          [-58.43, -34.58],
+          [-58.43, -34.58],
+          [-58.43, -34.58]
+        ]
+      ]
+    },
+    "deliveryFee": 2.5,
+    "minOrderAmount": 12.0,
+    "estimatedTime": 25
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Pizzas",
+    "description": "Our delicious pizzas",
+    "order": 1,
+    "station": "OVEN"
+  },
+  {
+    "name": "Hamburguesas",
+    "description": "Juicy burgers",
+    "order": 2,
+    "station": "GRILL"
+  },
+  {
+    "name": "Principales",
+    "description": "Main dishes",
+    "order": 3,
+    "station": "GRILL"
+  },
+  {
+    "name": "Acompañamientos",
+    "description": "Side dishes",
+    "order": 4,
+    "station": "FRYER"
+  },
+  {
+    "name": "Ensaladas",
+    "description": "Fresh salads",
+    "order": 5,
+    "station": "COLD"
+  },
+  {
+    "name": "Bebidas",
+    "description": "Refreshing drinks",
+    "order": 6,
+    "station": "DRINKS"
+  },
+  {
+    "name": "Postres",
+    "description": "Sweet treats",
+    "order": 7,
+    "station": "COLD"
+  }
+]
